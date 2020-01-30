@@ -1,0 +1,3 @@
+Idag så gjorde jag klart databasen och la in den i prodjektmappen. Jag Fixade även sidor där man kan logga in, registrera sig och där quotsen sedan kommer att ligga. Jag lyckades att göra RESTFUL-routes så det var bra.
+
+Nästa vecka ska jag fortsätta att koda vidare och kolla på before och after-block. Sedan ska jag även titta på helper-funktioner och se ifall jag kan börja att skapa några. Först behöver jag nog dock koda vidare så att man vet vad de funktionerna ska göra. 
