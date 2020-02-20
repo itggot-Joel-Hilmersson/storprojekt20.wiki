@@ -1,0 +1,3 @@
+Idag började jag föra över saker till model.rb filen istället för app.rb filen. Blev dock inte klar med det då mins smarta ide inte tycker om strings utan vill ha variabler istället. Problemet med det är att för att kunna skicka datan behöver jag användra en string för att det ska vara adaptive vilket den inte gillar. Hoppas kunna hitta en nice lösning då jag i annat fall behöver mer funktioner där det annars skulle kunna vara en.
+
+Utöver det så gjorde jag inte så mycket mer men jag tror jag ska göra hemma och lösa problemet. Behöver fortfarande titta på dynamiska Routs och förstå hur de fungerar.  
