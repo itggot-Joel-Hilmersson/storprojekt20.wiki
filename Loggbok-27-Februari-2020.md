@@ -1,0 +1,3 @@
+Jag lyckades att lösa problemet som jag hade där databasfunktionen inte tyckte om min string som jag skickade till den. (Använde en array istället så fungerade det). Sedan förde jag över resten av det verifikationen och databaskontakterna till model.rb filen och felsökte så att det inte hade blivit några fel. Jag började sedan att skapa stället där en admin kan lägga till nya quotes och därmed ett antal nya slimfiler.
+
+Nästa vecka hoppas jag bli klar med admin sakerna så att admin kan lägga ut nya quotes. Kanske gör jag detta hemma då vi skulle prata med Emil om hur projektet går. Andra saker som sedan ska göras är att implementera kundvagnen och biblioteket och sedan sidan där man ska kunna säga de quotsen som man äger.    
