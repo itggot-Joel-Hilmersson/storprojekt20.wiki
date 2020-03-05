@@ -1,0 +1,3 @@
+Idag blev jag klar med själva core funktionerna på sidan vilken innebär att man nu kan lägga saker i kundvagnen, köpa och sedan säga quotsen för att få quota (pengar). Jag saknar fortfarande många validering till många av sakerna samt att jag ska fixa delete-funktioner och update-funktioner till vissa av sakerna som saknar det just nu. 
+
+Till nästa vecka hoppas jag kunna göra lite validering och saker.  
