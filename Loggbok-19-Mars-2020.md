@@ -1,0 +1,3 @@
+Idag så hade jag samtal med Emil. Det såg ganska bra ut men jag ska titta mer på updatefunktionerna och en delete cascade funktion. Annars så har jag lagt till ett before-block och flyttat kod dit istället. Har även gjort en timeout funktion ifall man försöker att logga in för många gånger. 
+
+Nästa vecka hoppas jag kunna fixa update-funktion och deletefunktion till quotsen. Jag hoppas även kunna göra klart checken vilken användarnivå man har och se till att man bara får se det man ska ha tillgång till.
