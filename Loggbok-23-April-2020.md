@@ -1,0 +1,5 @@
+Glömde skriva dagbok förra veckan så jag tar vad jag gjorde då nu. Jag fixade en delete cascade funktion för quotsen samt ett snabbt sätt där man kan uppdatera quotsens data. Jag la även in början på yardoc men har inte börjat kommentera än.
+
+Denna vecka fortsatte jag med att göra så att man kan uppdatera origin delen av databasen. Av någon anledning så lyckades jag dock inte att få till deletfunktionen då det skapade en error när man visade informationen om quotsen eftersom den datan inte fanns att hitta. Delete cascade fungerade inte häller så jag valde att skippa deletefunktionen just där eftersom jag redan har den på andra ställen. Sedan implementerade jag ett sätt så att man inte kan lägga quotes som man redan har i kundvagnen eller biblioteket när man är inne och tittar på specifika quotes.
+
+Det som fortfarande behövs göras är dokumentation plus helst lite CSS. Andra menyfunktioner hade också varit nice. Dessa ska jag göra innan inlämningen på söndag. 
